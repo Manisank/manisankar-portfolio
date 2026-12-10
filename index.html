@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en" data-theme="ink">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Manisankar Reddy Ravi · Data Scientist & ML Engineer</title>
+<meta name="description" content="Data Scientist & ML Engineer in Hyderabad. Document intelligence with Claude LLM, fraud scoring, Databricks and explainable ML for P&C insurance.">
+<meta name="author" content="Manisankar Reddy Ravi">
+
+<!-- Link preview for LinkedIn / WhatsApp / X. Update the URLs if your site address changes. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Manisankar Reddy Ravi · Data Scientist & ML Engineer">
+<meta property="og:description" content="Document intelligence, fraud scoring and explainable ML for P&C insurance. Python, PySpark, Databricks, Claude LLM, XGBoost, SHAP.">
+<meta property="og:url" content="https://manisank.github.io/manisankar-portfolio/">
+<meta property="og:image" content="https://manisank.github.io/manisankar-portfolio/assets/mani_pic.jpg">
+<meta name="twitter:card" content="summary">
+
+<script>
+  // Apply saved theme before paint so there's no flash.
+  try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  // Visitor chose animations on, even though their system asks for reduced motion.
+  try { if (localStorage.getItem("motion") === "on") document.documentElement.classList.add("force-motion"); } catch (e) {}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Instrument+Sans:wght@400..700&family=JetBrains+Mono:wght@100..800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1215'/%3E%3Ctext x='16' y='21' font-family='monospace' font-size='13' font-weight='700' text-anchor='middle' fill='%23f2b84b'%3EMR%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<!-- Boot sequence -->
+<div class="boot" id="boot" aria-hidden="true">
+  <pre class="boot__log" id="boot-log"></pre>
+  <div class="boot__bar"><i id="boot-bar"></i></div>
+  <p class="boot__hint">click to skip</p>
+</div>
+
+<!-- The whole page sits on one particle cloud that re-embeds itself per section -->
+<canvas class="field" id="field" aria-hidden="true"></canvas>
+<p class="hud" id="hud" aria-hidden="true"><span>embedding</span> <b id="hud-name">spiral_galaxy</b> <span id="hud-n"></span></p>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+<div class="fx-grain" aria-hidden="true"></div>
+<div class="fx-overlay" aria-hidden="true"></div>
+
+<a class="skip" href="#main">Skip to content</a>
+<button class="motion-btn" id="motion-btn" type="button" hidden></button>
+
+<header class="topbar">
+  <div class="wrap wrap--wide topbar__inner">
+    <a class="brand" href="#top" aria-label="Back to top">
+      <span class="brand__mark">MR</span>
+      <span class="brand__name">manisankar<span class="brand__ext">.ml</span></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Sections">
+      <i class="nav__pill" id="nav-pill" aria-hidden="true"></i>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="topbar__actions">
+      <div class="themes" id="themes">
+        <button class="icon-btn" id="theme-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Choose a theme">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 0 0 0 18c1 0 1.6-.8 1.6-1.6 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.7-1.6 1.6-1.6H16a5 5 0 0 0 5-5C21 6.6 17 3 12 3ZM6.5 12a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm3-4a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm3 4a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Z"/></svg>
+        </button>
+        <div class="themes__menu" id="theme-menu" role="menu" hidden>
+          <button role="menuitemradio" data-set="ink"><i style="--a:#f2b84b;--b:#4fd1c5;--c:#0b1215"></i>Midnight Ink</button>
+          <button role="menuitemradio" data-set="synth"><i style="--a:#ff3d9a;--b:#2de2ff;--c:#140326"></i>Synthwave</button>
+          <button role="menuitemradio" data-set="terminal"><i style="--a:#39ff88;--b:#ffb000;--c:#040a06"></i>Terminal</button>
+          <button role="menuitemradio" data-set="blueprint"><i style="--a:#ff5a36;--b:#1f5eff;--c:#eef3fa"></i>Blueprint</button>
+        </div>
+      </div>
+      <a class="btn btn--small magnetic" id="resume-top" href="assets/Manisankar_Reddy_Ravi_Resume.pdf" target="_blank" rel="noopener">Resume ↓</a>
+    </div>
+  </div>
+</header>
+
+<!-- Phone navigation -->
+<nav class="dock" id="dock" aria-label="Sections">
+  <a href="#work">Work</a>
+  <a href="#about">About</a>
+  <a href="#experience">Exp</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top" data-shape="galaxy">
+    <div class="hero__grid-floor" aria-hidden="true"></div>
+    <div class="wrap wrap--wide hero__inner">
+      <div class="hero__id" data-anim>
+        <div class="avatar-wrap"><img class="avatar" id="hero-photo" src="assets/mani_pic.jpg" alt="Portrait of Manisankar Reddy Ravi" width="60" height="60"></div>
+        <div>
+          <p class="hello">Hi, I'm</p>
+          <p class="hero__loc"><span class="pin">◉</span> <span id="hero-loc">Hyderabad, India</span></p>
+        </div>
+        <p class="chip chip--live" id="hero-avail"><span class="dot" aria-hidden="true"></span><span></span></p>
+      </div>
+      <h1 class="hero__name" id="hero-name">Manisankar Reddy Ravi</h1>
+      <div class="hero__foot">
+        <div class="hero__copy">
+          <p class="hero__role" data-anim><span class="prompt">&gt;</span> <span id="typed">Data Scientist</span><span class="caret" aria-hidden="true"></span></p>
+          <p class="hero__headline" id="hero-headline" data-anim></p>
+        </div>
+        <div class="hero__cta" data-anim>
+          <a class="btn magnetic" href="#work">See my work <span aria-hidden="true">→</span></a>
+          <a class="btn btn--ghost magnetic" id="cta-linkedin" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21h-4V9Z"/></svg>LinkedIn</a>
+          <a class="btn btn--ghost magnetic" id="cta-github" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg>GitHub</a>
+        </div>
+      </div>
+    </div>
+    <a class="scroll-cue" href="#showcase" aria-label="Scroll down"><span></span></a>
+  </section>
+
+  <!-- SIGNATURE DEMO: a claim note parsed by the same kind of pipeline I build at work -->
+  <section class="section showcase" id="showcase">
+    <div class="wrap wrap--wide">
+      <header class="section__head">
+        <p class="key">live_demo</p>
+        <h2 data-split>Watch a claim note become a fraud score</h2>
+      </header>
+      <div class="showcase__stage" id="showcase-stage">
+        <figure class="demo tilt" id="demo" aria-label="Animated example: a claim note is parsed by regex and an LLM, then scored for fraud risk">
+          <div class="demo__bar">
+            <span class="demo__dots"><i></i><i></i><i></i></span>
+            <span class="demo__file">claim_note_8841.txt</span>
+            <span class="demo__stage" id="demo-stage">scored</span>
+          </div>
+          <div class="demo__body">
+            <div class="demo__col">
+              <div class="demo__doc" aria-hidden="true">
+                <div class="scanline"></div>
+                <p><span class="k">POLICY NO:</span> <mark class="rx" data-step="1">HO3-447120</mark></p>
+                <p><span class="k">DATE OF LOSS:</span> <mark class="rx" data-step="1">03/14/2025</mark></p>
+                <p class="demo__note">Adjuster: insured reports <mark class="llm" data-step="2">water damage</mark> in kitchen after pipe burst. <mark class="llm" data-step="2">Third claim in 14 months</mark>. Contractor <mark class="llm" data-step="2">estimate filed same day as FNOL</mark>.</p>
+              </div>
+              <div class="demo__legend" aria-hidden="true">
+                <span><i class="sw sw--rx"></i>regex</span>
+                <span><i class="sw sw--llm"></i>Claude LLM</span>
+              </div>
+            </div>
+            <pre class="demo__json" aria-hidden="true"><code><span data-step="3">{</span>
+<span data-step="3">  <b>"policy_no"</b>: "HO3-447120",</span>
+<span data-step="3">  <b>"loss_date"</b>: "2025-03-14",</span>
+<span data-step="3">  <b>"peril"</b>: "water",</span>
+<span data-step="3">  <b>"claims_14m"</b>: 3,</span>
+<span data-step="3">  <b>"estimate_lag_days"</b>: 0</span>
+<span data-step="3">}</span></code></pre>
+            <div class="demo__score" data-step="4" aria-hidden="true">
+              <div class="score__head">
+                <span>fraud_score</span>
+                <strong id="demo-score">0.78</strong>
+                <span class="pill pill--risk">refer to SIU</span>
+              </div>
+              <div class="score__track"><div class="score__fill" style="--v:.78"></div></div>
+              <ul class="drivers">
+                <li><span>claims_14m</span><i style="--w:.62"></i><em>+0.31</em></li>
+                <li><span>estimate_lag_days</span><i style="--w:.44"></i><em>+0.22</em></li>
+                <li><span>peril = water</span><i style="--w:.1"></i><em>+0.05</em></li>
+              </ul>
+            </div>
+          </div>
+          <figcaption>Synthetic example · client data stays private</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH MARQUEE -->
+  <div class="marquee" aria-label="Technologies I use">
+    <div class="marquee__row"><div class="marquee__track" id="marquee"></div></div>
+    <div class="marquee__row"><div class="marquee__track marquee__track--rev" id="marquee-rev" aria-hidden="true"></div></div>
+  </div>
+
+  <!-- STATS -->
+  <section class="wrap">
+    <dl class="stats" id="stats"></dl>
+  </section>
+
+  <!-- WORK -->
+  <section class="section" id="work" data-shape="clusters">
+    <div class="wrap">
+      <header class="section__head section__head--row">
+        <div>
+          <p class="key">selected_work</p>
+          <h2 data-split>Projects</h2>
+        </div>
+        <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+      </header>
+      <div class="deck" id="projects"></div>
+    </div>
+  </section>
+
+  <!-- PIPELINE -->
+  <section class="section" id="how" data-shape="wave">
+    <div class="wrap pipe-scene" id="pipe-scene">
+      <header class="section__head">
+        <p class="key">how_i_build</p>
+        <h2 data-split>From a scanned claim file to a score someone can defend</h2>
+      </header>
+      <div class="pipe-wrap" id="pipe-wrap">
+        <ol class="pipe" id="pipe">
+          <li>
+            <div><b>Ingest</b><span>Claim PDFs, adjuster notes, policy files land in S3</span><small>AWS S3</small></div>
+            <pre aria-hidden="true">s3://claims-raw/2025/03/
+├─ claim_8841.pdf
+├─ adjuster_note_8841.txt
+└─ policy_HO3-447120.pdf
+
+<em>3 objects · 2.4 MB</em></pre>
+          </li>
+          <li>
+            <div><b>Parse</b><span>Regex pulls headers, Claude LLM reads the free text</span><small>Regex · Claude</small></div>
+            <pre aria-hidden="true"><em>regex  →</em> policy_no, loss_date
+<em>claude →</em> peril, prior_claims,
+          estimate_timing
+
+{ "peril": "water",
+  "prior_claims": 2 }</pre>
+          </li>
+          <li>
+            <div><b>Curate</b><span>PySpark jobs write clean Delta tables</span><small>Databricks · Delta</small></div>
+            <pre aria-hidden="true">silver.claims
+claim_id │ peril │ loss_date
+─────────┼───────┼───────────
+8841     │ water │ 2025-03-14
+8842     │ wind  │ 2025-03-15
+8843     │ theft │ 2025-03-15</pre>
+          </li>
+          <li>
+            <div><b>Engineer</b><span>Claim history, timing and peril become features</span><small>PySpark</small></div>
+            <pre aria-hidden="true">gold.claim_features
+claims_14m         3
+estimate_lag_days  0
+peril_water        1
+
+<em>one row per claim</em></pre>
+          </li>
+          <li>
+            <div><b>Score</b><span>Fraud score with the reasons attached</span><small>Rules · XGBoost · SHAP</small></div>
+            <pre aria-hidden="true">fraud_score = <em>0.78</em>
+
+claims_14m         ████████ +0.31
+estimate_lag_days  ██████   +0.22
+peril = water      █        +0.05</pre>
+          </li>
+          <li>
+            <div><b>Show</b><span>Streamlit demos for client teams</span><small>Streamlit</small></div>
+            <pre aria-hidden="true">┌ Claim 8841 ──────────────┐
+│ Risk   ███████▒▒  0.78   │
+│ Action refer to SIU      │
+│ Why    3 claims in 14 mo │
+└──────────────────────────┘</pre>
+          </li>
+        </ol>
+        <p class="pipe__note">Synthetic data, shown one stage at a time</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about" data-shape="moons">
+    <div class="wrap about">
+      <div class="about__photo tilt">
+        <img src="assets/mani_pic.jpg" alt="Manisankar Reddy Ravi" id="about-photo" loading="lazy" width="460" height="460">
+        <div class="about__tag"><span class="dot" aria-hidden="true"></span> currently: building GenAI for insurance</div>
+      </div>
+      <div class="about__text">
+        <p class="key">about</p>
+        <h2 data-split>Hi, I'm Manisankar.</h2>
+        <div id="about-body"></div>
+        <div class="edu" id="edu"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section" id="experience" data-shape="helix">
+    <div class="wrap">
+      <header class="section__head">
+        <p class="key">experience</p>
+        <h2 data-split>Where I've worked</h2>
+      </header>
+      <div class="timeline-wrap">
+        <div class="timeline-rail" aria-hidden="true"><i id="rail-fill"></i></div>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills" data-shape="sphere">
+    <div class="wrap">
+      <header class="section__head">
+        <p class="key">skills</p>
+        <h2 data-split>Toolkit</h2>
+      </header>
+      <div class="skills" id="skill-groups"></div>
+      <div class="learning" id="learning" hidden></div>
+    </div>
+  </section>
+
+  <!-- UPDATES -->
+  <section class="section" id="updates" data-shape="roll">
+    <div class="wrap">
+      <header class="section__head">
+        <p class="key">changelog</p>
+        <h2 data-split>Updates</h2>
+        <p class="lede">New projects, write-ups and things I'm learning, newest first.</p>
+      </header>
+      <ul class="log" id="log"></ul>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact" data-shape="hello">
+    <div class="wrap contact__inner">
+      <p class="key">contact</p>
+      <h2 class="contact__title">Hiring for <span class="grad">data science</span> or <span class="grad">ML</span>?<br>Let's talk.</h2>
+      <div class="contact__row">
+        <button class="contact__email magnetic" type="button" id="copy-email"><span id="email-text"></span><small>click to copy</small></button>
+      </div>
+      <div class="contact__row">
+        <a class="btn btn--ghost magnetic" id="contact-linkedin" href="#" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn btn--ghost magnetic" id="contact-github" href="#" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="btn magnetic" id="contact-resume" href="#" target="_blank" rel="noopener">Download resume ↓</a>
+      </div>
+      <p class="toast" id="toast" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <span>© <span id="year">2026</span> Manisankar Reddy Ravi</span>
+    <span>model.predict(you) → <b>"let's work together"</b></span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
